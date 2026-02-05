@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi primera página</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #fbc2eb, #a6c1ee);
+            margin: 0;
+            padding: 0;
+        }
+
+        .contenedor {
+            width: 85%;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            text-align: center;
+            color: #6a0572;
+        }
+
+        h2 {
+            text-align: center;
+            color: #4a148c;
+            margin-top: 40px;
+        }
+
+        /* TARJETAS DE PASATIEMPOS */
+        .pasatiempos {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .tarjeta {
+            background: #f5f5f5;
+            width: 250px;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: scale(1.05);
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .tarjeta p {
+            text-align: center;
+            font-size: 18px;
+            padding: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        /* TABLA */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #d1c4e9;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #555;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <h1>¡Hola, Compañeros!</h1>
+        <p style="text-align:center;">Este es mi primer documento HTML.</p>
+
+        <h2>Mis pasatiempos</h2>
+
+        <div class="pasatiempos">
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1571019613914-85f342c6a11e" alt="Ejercicio">
+                <p>Hacer ejercicio</p>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1501973801540-537f08ccae7b" alt="Atardecer">
+                <p>Salir a ver atardeceres</p>
+            </div>
+
+            <div class="tarjeta">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4" alt="Música">
+                <p>Escuchar música</p>
+            </div>
+        </div>
+
+        <h2>Mis materias del semestre</h2>
+
+        <table>
+            <tr>
+                <th>Día</th>
+                <th>Materia</th>
+            </tr>
+            <tr>
+                <td>Lunes</td>
+                <td>Estadística</td>
+            </tr>
+            <tr>
+                <td>Jueves</td>
+                <td>Programación</td>
+            </tr>
+            <tr>
+                <td>Viernes</td>
+                <td>Inglés</td>
+            </tr>
+        </table>
+
+        <footer>
+            💻 Mi primera página web en HTML
+        </footer>
+    </div>
+</body>
+</html>
